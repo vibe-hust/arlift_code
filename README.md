@@ -8,7 +8,7 @@
 <sup>2</sup> Centrum voor Wiskunde en Informatica (CWI)<br>
 <sup>3</sup> University of Trento
 
-[🌐 Project website](https://vibe-hust.github.io/arlift_page/) · <a href="https://github.com/vibe-hust/arlift_code"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/github-mark-white.svg"><img src="docs/assets/github-mark.svg" width="16" height="16" alt="GitHub"></picture> Code repository</a> · [📄 Paper](https://vibe-hust.github.io/arlift_page/ARLIFT-paper.pdf)
+[🌐 Project website](https://vibe-hust.github.io/arlift_page/) · <a href="https://github.com/vibe-hust/arlift_code"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/github-mark-white.svg"><img src="docs/assets/github-mark.svg" width="16" height="16" alt="GitHub"></picture> Code repository</a> · [📄 Paper (arXiv)](https://arxiv.org/abs/2612.01190)
 
 **High-resolution video generation with low-resolution draft guidance.** ARLIFT generates a low-resolution draft and uses its structure to guide a second pass at twice the width and height. This repository contains the inference code, model-specific settings, and scripts for downloading the pinned checkpoints.
 
@@ -197,10 +197,13 @@ If you use this work or code, please cite:
 
 ```bibtex
 @misc{zhu2026arlift,
-  title  = {{ARLIFT: Training-Free Resolution Extrapolation for Few-Step Autoregressive Video Generation}},
-  author = {Zhu, Gezhi and Zhou, Xuemei and Long, Teng and Hu, Vincent Tao},
-  year   = {2026},
-  url    = {https://github.com/vibe-hust/arlift_code}
+  title         = {{ARLIFT: Training-Free Resolution Extrapolation for Few-Step Autoregressive Video Generation}},
+  author        = {Zhu, Gezhi and Zhou, Xuemei and Long, Teng and Hu, Vincent Tao},
+  year          = {2026},
+  eprint        = {2612.01190},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.01190}
 }
 ```
 
